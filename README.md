@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Hunesh%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20%2F%20Machine%20Learning%20Engineer;Generative%20AI%20Developer;Python%20Developer;Building%20LLM%20Applications;Exploring%20AI%20Agents&center=true&width=600&height=50">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Full-Stack%20%2F%20Developer;AI%20%2F%20Machine%20Learning%20Engineer;Generative%20AI%20Developer;Python%20Developer;Building%20LLM%20Applications;Exploring%20AI%20Agents&center=true&width=600&height=50">
 </h1>
 
 <p align="center">
