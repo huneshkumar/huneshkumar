@@ -106,6 +106,26 @@
 
 ---
 
+
+## 🧪 Advanced Language Breakdown (REAL %)
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=huneshkumar&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=huneshkumar&theme=tokyonight"/>
+</p>
+
+---
+
+## 🧭 Current Focus
+
+- 🔄 Deep Learning
+- 🔄 Generative AI Systems
+- 🔄 AI Agents (Autonomous Workflows)
+- 🔄 LLM Fine-tuning & RAG Optimization
+
+---
+
+
 # 🐍 Contribution Snake Animation
 
 <p align="center">
